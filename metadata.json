@@ -1,0 +1,6 @@
+{
+  "name": "Global Chest Medicine Digital Ecosystem",
+  "description": "A multilingual, evidence-based platform for Chest Medicine education, Tuberculosis management, AI-assisted clinical decision support, research, and digital TB program management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
